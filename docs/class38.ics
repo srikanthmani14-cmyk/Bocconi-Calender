@@ -2730,6 +2730,19 @@ DESCRIPTION:Professor: Shibani Belwalkar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b0e5846d1409e00198b1e30@bocconi-planner
+DTSTAMP:20261201T051723Z
+LAST-MODIFIED:20261201T051723Z
+DTSTART:20270108T113000Z
+DTEND:20270108T123000Z
+SUMMARY:Extracurricular Activity: L&D session - Consuting Club - IMB 9 all 
+ batches- consulting primary and secondary members - Classroom 10
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: L&D session - Consuting Club - IMB 9 all batches- consult
+ ing primary and secondary members - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6aef11912ec3ab008747e766@bocconi-planner
 DTSTAMP:20261107T115545Z
 LAST-MODIFIED:20261107T115545Z
@@ -2785,6 +2798,19 @@ DESCRIPTION:Note: EXAM- 12068 ADVANCED DATA ANALYTICS
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b0e58781bc8320014c6765b@bocconi-planner
+DTSTAMP:20261201T051917Z
+LAST-MODIFIED:20261201T051917Z
+DTSTART:20270116T113000Z
+DTEND:20270116T123000Z
+SUMMARY:Extracurricular Activity: Consuting Club GL - IMB 9 all batches- co
+ nsulting primary and secondary members - Classroom 7
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: Consuting Club GL - IMB 9 all batches- consulting primary
+  and secondary members - Classroom 7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6aeaeaf4d10435001a039420@bocconi-planner
 DTSTAMP:20261104T082133Z
 LAST-MODIFIED:20261104T082133Z
@@ -2818,6 +2844,19 @@ DESCRIPTION:Professor: Shibani Belwalkar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b0e58f5fe9fb7007eeb4781@bocconi-planner
+DTSTAMP:20261201T052501Z
+LAST-MODIFIED:20261201T052501Z
+DTSTART:20270119T113000Z
+DTEND:20270119T123000Z
+SUMMARY:Extracurricular Activity: L&D Session - Consuting Club - IMB 9 all 
+ batches- consulting primary and secondary members - Classroom 10
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: L&D Session - Consuting Club - IMB 9 all batches- consult
+ ing primary and secondary members - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6aeb47fbaadc5100199dc537@bocconi-planner
 DTSTAMP:20261104T145847Z
 LAST-MODIFIED:20261104T145847Z
@@ -2837,6 +2876,19 @@ DTEND:20270121T070000Z
 SUMMARY:Human Resource Management
 LOCATION:Classroom 10 - SDA Asia center
 DESCRIPTION:Professor: Shibani Belwalkar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e5adc359775001957bdcb@bocconi-planner
+DTSTAMP:20261201T052847Z
+LAST-MODIFIED:20261201T052847Z
+DTSTART:20270121T113000Z
+DTEND:20270121T123000Z
+SUMMARY:Extracurricular Activity: Guest Lecture - Consuting Club - IMB 9 al
+ l batches- consulting primary and secondary members - Classroom 7
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: Guest Lecture - Consuting Club - IMB 9 all batches- consu
+ lting primary and secondary members - Classroom 7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2975,6 +3027,19 @@ DESCRIPTION:Professor: Joao Pedro Bastos Castilho
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b0e5b25fe9fb7007eeb4784@bocconi-planner
+DTSTAMP:20261201T053106Z
+LAST-MODIFIED:20261201T053106Z
+DTSTART:20270204T113000Z
+DTEND:20270204T123000Z
+SUMMARY:Extracurricular Activity: L&D Session - Consuting Club - Mandatory 
+ for Primary members\, optional for others - Classroom 10
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: L&D Session - Consuting Club - Mandatory for Primary memb
+ ers\, optional for others - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6af6986fff38f7012d8677bf@bocconi-planner
 DTSTAMP:20261113T045635Z
 LAST-MODIFIED:20261113T045635Z
@@ -2994,6 +3059,19 @@ DTEND:20270205T110000Z
 SUMMARY:Entrepreneurship Incubator
 LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Professor: Joao Pedro Bastos Castilho
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e5bd37604250014f668ad@bocconi-planner
+DTSTAMP:20261201T053252Z
+LAST-MODIFIED:20261201T053252Z
+DTSTART:20270205T113000Z
+DTEND:20270205T123000Z
+SUMMARY:Extracurricular Activity: Guest Lecture - Consuting Club - Mandator
+ y for Primary & secondary members - Classroom 7
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: Guest Lecture - Consuting Club - Mandatory for Primary & 
+ secondary members - Classroom 7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3085,6 +3163,19 @@ DESCRIPTION:Professor: Andrea Calabro'
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b0e5cb87604250014f668b0@bocconi-planner
+DTSTAMP:20261201T053640Z
+LAST-MODIFIED:20261201T053640Z
+DTSTART:20270211T113000Z
+DTEND:20270211T123000Z
+SUMMARY:Extracurricular Activity: L&D Session - Consuting Club - Mandatory 
+ for Primary members\, optional for others - Classroom 10
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: L&D Session - Consuting Club - Mandatory for Primary memb
+ ers\, optional for others - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6af6a592637b23013c99c714@bocconi-planner
 DTSTAMP:20261113T062354Z
 LAST-MODIFIED:20261113T062354Z
@@ -3104,6 +3195,19 @@ DTEND:20270212T110000Z
 SUMMARY:Corporate Strategy
 LOCATION:Classroom 4 - SDA Asia center
 DESCRIPTION:Professor: Andrea Calabro'
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e5d30359775001957bdd2@bocconi-planner
+DTSTAMP:20261201T054201Z
+LAST-MODIFIED:20261201T054201Z
+DTSTART:20270212T113000Z
+DTEND:20270212T123000Z
+SUMMARY:Extracurricular Activity: Guest Lecture - Consuting Club - Mandator
+ y for Primary & secondary members - Classroom 7
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: Guest Lecture - Consuting Club - Mandatory for Primary & 
+ secondary members - Classroom 7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3170,6 +3274,19 @@ DTEND:20270222T070000Z
 SUMMARY:Entrepreneurship Incubator
 LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Professor: Joao Pedro Bastos Castilho
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0e5eb913cfec007dc6a62b@bocconi-planner
+DTSTAMP:20261201T054456Z
+LAST-MODIFIED:20261201T054456Z
+DTSTART:20270223T113000Z
+DTEND:20270223T123000Z
+SUMMARY:Extracurricular Activity: Guest Lecture - Consuting Club - Mandator
+ y for Primary & secondary members - Classroom 7
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: Guest Lecture - Consuting Club - Mandatory for Primary & 
+ secondary members - Classroom 7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
