@@ -1937,6 +1937,18 @@ DESCRIPTION:Note: KPMG - Operations and Supply Chain - B5 -Classroom 10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b10eb99c4f5d30014ad59c4@bocconi-planner
+DTSTAMP:20261203T041101Z
+LAST-MODIFIED:20261203T041101Z
+DTSTART:20261203T123000Z
+DTEND:20261203T133000Z
+SUMMARY:Teaching Activity: Topic: Pre-Placement Talk – KNR Solutions - On
+ line
+LOCATION:Classroom 4 - SDA Asia center
+DESCRIPTION:Note: Topic: Pre-Placement Talk – KNR Solutions - Online
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6aeadaabc03fd500197e5bc7@bocconi-planner
 DTSTAMP:20261104T071213Z
 LAST-MODIFIED:20261104T071213Z
@@ -2043,6 +2055,18 @@ SUMMARY:Extracurricular Activity: Niva Bupa Health Insurance - Joint Certif
 LOCATION:Classroom 7 - SDA Asia center
 DESCRIPTION:Note: Niva Bupa Health Insurance - Joint Certification Programm
  e (JCP 3.0)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1147217ab03000199743df@bocconi-planner
+DTSTAMP:20261203T104126Z
+LAST-MODIFIED:20261203T104126Z
+DTSTART:20261207T104500Z
+DTEND:20261207T114500Z
+SUMMARY:Extracurricular Activity: Ops L&D- Mandatory for Primary and Second
+ ary members
+LOCATION:Classroom 1 - SDA Asia center
+DESCRIPTION:Note: Ops L&D- Mandatory for Primary and Secondary members
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2210,6 +2234,19 @@ DTEND:20261212T103000Z
 SUMMARY:Sales & Channel Management
 LOCATION:Classroom 2 - SDA Asia center
 DESCRIPTION:Professor: Devarajan Rangarajan
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1147a76810c30014e9d529@bocconi-planner
+DTSTAMP:20261203T104434Z
+LAST-MODIFIED:20261203T104434Z
+DTSTART:20261212T083000Z
+DTEND:20261212T100000Z
+SUMMARY:Extracurricular Activity: GL Ops- Mandatory for Primary and Seconda
+ ry members and GREEN Batch- Classroom 7
+LOCATION:Classroom 7 - SDA Asia center
+DESCRIPTION:Note: GL Ops- Mandatory for Primary and Secondary members and G
+ REEN Batch- Classroom 7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
