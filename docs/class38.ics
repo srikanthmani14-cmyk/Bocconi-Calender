@@ -2022,15 +2022,27 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6ad5da9ebeceea015cb73975@bocconi-planner
-DTSTAMP:20261125T100229Z
-LAST-MODIFIED:20261125T100229Z
+DTSTAMP:20261205T065737Z
+LAST-MODIFIED:20261205T065737Z
 DTSTART:20261206T043000Z
 DTEND:20261206T103000Z
-SUMMARY:Extracurricular Activity: HR Workforce club Event- HR1 Conclave - C
- lassroom 7 & 8 & CR9
+SUMMARY:Extracurricular Activity: HR Workforce club Event- HR1 Conclave - T
+ -Floor
 LOCATION:Classroom 8 - SDA Asia center
-DESCRIPTION:Note: HR Workforce club Event- HR1 Conclave - Classroom 7 & 8 &
-  CR9
+DESCRIPTION:Note: HR Workforce club Event- HR1 Conclave - T-Floor
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b13961f60025c0040609f6d@bocconi-planner
+DTSTAMP:20261205T044444Z
+LAST-MODIFIED:20261205T044444Z
+DTSTART:20261207T023000Z
+DTEND:20261207T033000Z
+SUMMARY:Extracurricular Activity: Guest Lecture - Sales and Marketing prima
+ ry and secondary - Classroom 8 - 7:30AM
+LOCATION:Classroom 8 - SDA Asia center
+DESCRIPTION:Note: Guest Lecture - Sales and Marketing primary and secondary
+  - Classroom 8 - 7:30AM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2070,17 +2082,17 @@ DESCRIPTION:Note: Ops L&D- Mandatory for Primary and Secondary members
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6ae840ffcd3a660019cce65b@bocconi-planner
-DTSTAMP:20261102T075248Z
-LAST-MODIFIED:20261102T075248Z
-DTSTART:20261207T120000Z
-DTEND:20261207T130000Z
+UID:6b13b667ca72f60014cbff2d@bocconi-planner
+DTSTAMP:20261205T070649Z
+LAST-MODIFIED:20261205T070649Z
+DTSTART:20261207T104500Z
+DTEND:20261207T114500Z
 SUMMARY:Extracurricular Activity: Guest Lecture - Consulting Club - mandato
  ry for primary  and secondary members and optional for others - Classroom 
- 10
-LOCATION:Classroom 10 - SDA Asia center
+ 8
+LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Note: Guest Lecture - Consulting Club - mandatory for primary  
- and secondary members and optional for others - Classroom 10
+ and secondary members and optional for others - Classroom 8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
