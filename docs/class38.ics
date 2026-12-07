@@ -2120,6 +2120,20 @@ DESCRIPTION:Note: KPMG - Operations and Supply Chain - B5 - Classroom 8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b164ba32881d80019b75de6@bocconi-planner
+DTSTAMP:20261207T061336Z
+LAST-MODIFIED:20261207T061336Z
+DTSTART:20261208T070000Z
+DTEND:20261208T080000Z
+SUMMARY:Extracurricular Activity: PlaceCom GL | Uniqus Consulting | Shubhas
+ hish C\nBatches: Blue Batch + Consulting (Primary & secondary members) - C
+ lassroom 10
+LOCATION:Classroom 7 - SDA Asia center
+DESCRIPTION:Note: PlaceCom GL | Uniqus Consulting | Shubhashish C\nBatches:
+  Blue Batch + Consulting (Primary & secondary members) - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6ae184adc7e7bf0028d949ac@bocconi-planner
 DTSTAMP:20261028T051651Z
 LAST-MODIFIED:20261028T051651Z
@@ -2478,6 +2492,17 @@ DTEND:20261218T150000Z
 SUMMARY:Teaching Activity: KPMG - Financial Analytics - B3 - Classroom 10
 LOCATION:Classroom 9 - SDA Asia center
 DESCRIPTION:Note: KPMG - Financial Analytics - B3 - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b164d852881d80019b75dec@bocconi-planner
+DTSTAMP:20261207T060931Z
+LAST-MODIFIED:20261207T060931Z
+DTSTART:20261219T063000Z
+DTEND:20261219T073000Z
+SUMMARY:Teaching Activity: PlaceCom GL | Fibe | Vivek Sapre
+LOCATION:Classroom 4 - SDA Asia center
+DESCRIPTION:Note: PlaceCom GL | Fibe | Vivek Sapre
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
