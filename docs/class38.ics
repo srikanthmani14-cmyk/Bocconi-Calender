@@ -2120,17 +2120,17 @@ DESCRIPTION:Note: KPMG - Operations and Supply Chain - B5 - Classroom 8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6b164ba32881d80019b75de6@bocconi-planner
-DTSTAMP:20261207T061336Z
-LAST-MODIFIED:20261207T061336Z
+UID:6b16b6837ab0300019977a4b@bocconi-planner
+DTSTAMP:20261207T133903Z
+LAST-MODIFIED:20261207T133903Z
 DTSTART:20261208T070000Z
 DTEND:20261208T080000Z
 SUMMARY:Extracurricular Activity: PlaceCom GL | Uniqus Consulting | Shubhas
- hish C\nBatches: Blue Batch + Consulting (Primary & secondary members) - C
- lassroom 10
+ hish C\nBatches: Green Batch + Consulting (Primary & secondary members) - 
+ Classroom 10
 LOCATION:Classroom 7 - SDA Asia center
 DESCRIPTION:Note: PlaceCom GL | Uniqus Consulting | Shubhashish C\nBatches:
-  Blue Batch + Consulting (Primary & secondary members) - Classroom 10
+  Green Batch + Consulting (Primary & secondary members) - Classroom 10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
