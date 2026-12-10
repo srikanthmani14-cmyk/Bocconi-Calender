@@ -2220,14 +2220,18 @@ DESCRIPTION:Note: KPMG - HR Analytics - B2 - Classroom 10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6a210b3a9a52e00014beb101@bocconi-planner
-DTSTAMP:20260604T052116Z
-LAST-MODIFIED:20260604T052116Z
-DTSTART:20261211T033000Z
-DTEND:20261211T063000Z
-SUMMARY:Sales & Channel Management
-LOCATION:Classroom 2 - SDA Asia center
-DESCRIPTION:Professor: Devarajan Rangarajan
+UID:6b1a620df53a1600aba210d6@bocconi-planner
+DTSTAMP:20261210T082701Z
+LAST-MODIFIED:20261210T082701Z
+DTSTART:20261211T083000Z
+DTEND:20261211T093000Z
+SUMMARY:Teaching Activity: PlaceCom GL | VISA | Mr. Ravi Gupta |  ⁠Batch:
+  Finance and Sales & Marketing Club Primary + Secondary of both (excluding
+  Red batch) | Classroom 10
+LOCATION:Classroom 7 - SDA Asia center
+DESCRIPTION:Note: PlaceCom GL | VISA | Mr. Ravi Gupta |  ⁠Batch: Finance 
+ and Sales & Marketing Club Primary + Secondary of both (excluding Red batc
+ h) | Classroom 10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2264,27 +2268,29 @@ DESCRIPTION:Professor: Chandan Dasgupta
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6aed9c871d60330014ae786a@bocconi-planner
-DTSTAMP:20261106T092427Z
-LAST-MODIFIED:20261106T092427Z
-DTSTART:20261212T073000Z
-DTEND:20261212T103000Z
-SUMMARY:Sales & Channel Management
-LOCATION:Classroom 2 - SDA Asia center
-DESCRIPTION:Professor: Devarajan Rangarajan
+UID:6b1a347acd218f001955cf84@bocconi-planner
+DTSTAMP:20261210T051159Z
+LAST-MODIFIED:20261210T051159Z
+DTSTART:20261212T063000Z
+DTEND:20261212T073000Z
+SUMMARY:Extracurricular Activity: GL Ops- Mandatory for Primary and Seconda
+ ry members and Yellow Batch- Classroom 7
+LOCATION:Classroom 7 - SDA Asia center
+DESCRIPTION:Note: GL Ops- Mandatory for Primary and Secondary members and Y
+ ellow Batch- Classroom 7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6b1147a76810c30014e9d529@bocconi-planner
-DTSTAMP:20261203T104434Z
-LAST-MODIFIED:20261203T104434Z
+UID:6b1a4fc0f53a1600aba2079f@bocconi-planner
+DTSTAMP:20261210T070906Z
+LAST-MODIFIED:20261210T070906Z
 DTSTART:20261212T083000Z
-DTEND:20261212T100000Z
-SUMMARY:Extracurricular Activity: GL Ops- Mandatory for Primary and Seconda
- ry members and GREEN Batch- Classroom 7
+DTEND:20261212T093000Z
+SUMMARY:Extracurricular Activity: BTC GL - mandatory for Primary & Secondar
+ y Members - Classroom 8
 LOCATION:Classroom 7 - SDA Asia center
-DESCRIPTION:Note: GL Ops- Mandatory for Primary and Secondary members and G
- REEN Batch- Classroom 7
+DESCRIPTION:Note: BTC GL - mandatory for Primary & Secondary Members - Clas
+ sroom 8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2301,19 +2307,6 @@ DESCRIPTION:Note: L&D Session - Consulting Club - Mandatory for primary and
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6ae96baef488cc0014c6d7b7@bocconi-planner
-DTSTAMP:20261103T050603Z
-LAST-MODIFIED:20261103T050603Z
-DTSTART:20261212T120000Z
-DTEND:20261212T130000Z
-SUMMARY:Extracurricular Activity: BTC Session - Mandatory for Primary and S
- econdary members of BTC - Classroom 8
-LOCATION:Classroom 8 - SDA Asia center
-DESCRIPTION:Note: BTC Session - Mandatory for Primary and Secondary members
-  of BTC - Classroom 8
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:6ae96f44e3aa7d0014d560f4@bocconi-planner
 DTSTAMP:20261103T052158Z
 LAST-MODIFIED:20261103T052158Z
@@ -2322,17 +2315,6 @@ DTEND:20261213T123000Z
 SUMMARY:Teaching Activity: Finance Day - Event
 LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Note: Finance Day - Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:6a210d80d5c1030019db873f@bocconi-planner
-DTSTAMP:20260604T053101Z
-LAST-MODIFIED:20260604T053101Z
-DTSTART:20261214T033000Z
-DTEND:20261214T063000Z
-SUMMARY:Sales & Channel Management
-LOCATION:Classroom 2 - SDA Asia center
-DESCRIPTION:Professor: Devarajan Rangarajan
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2414,17 +2396,6 @@ DTEND:20261217T063000Z
 SUMMARY:Business Communication Workshop
 LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Note: YELLOW Sub BATCH 2
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:6a54857bb6bfb500198e696f@bocconi-planner
-DTSTAMP:20260713T064217Z
-LAST-MODIFIED:20260713T064217Z
-DTSTART:20261217T073000Z
-DTEND:20261217T103000Z
-SUMMARY:Sales & Channel Management
-LOCATION:Classroom 2 - SDA Asia center
-DESCRIPTION:Professor: Devarajan Rangarajan
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
