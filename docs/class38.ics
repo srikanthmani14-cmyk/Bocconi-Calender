@@ -2926,6 +2926,19 @@ DESCRIPTION:Note: L&D Session - Consuting Club - IMB 9 all batches- consult
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b2212b723129400b5e1b88f@bocconi-planner
+DTSTAMP:20261216T042602Z
+LAST-MODIFIED:20261216T042602Z
+DTSTART:20270119T113000Z
+DTEND:20270119T123000Z
+SUMMARY:Extracurricular Activity: BTC Session - Primary and Secondary membe
+ rs of BTC - Classroom 2
+LOCATION:Classroom 9 - SDA Asia center
+DESCRIPTION:Note: BTC Session - Primary and Secondary members of BTC - Clas
+ sroom 2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6aeb47fbaadc5100199dc537@bocconi-planner
 DTSTAMP:20261104T145847Z
 LAST-MODIFIED:20261104T145847Z
@@ -2934,6 +2947,19 @@ DTEND:20270120T063000Z
 SUMMARY:Business Communication Workshop
 LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Note: YELLOW Sub BATCH 3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2212ebb4062f01310ea0da@bocconi-planner
+DTSTAMP:20261216T042625Z
+LAST-MODIFIED:20261216T042625Z
+DTSTART:20270120T113000Z
+DTEND:20270120T123000Z
+SUMMARY:Extracurricular Activity: BTC Session - Primary and Secondary membe
+ rs of BTC - Classroom 2
+LOCATION:Classroom 9 - SDA Asia center
+DESCRIPTION:Note: BTC Session - Primary and Secondary members of BTC - Clas
+ sroom 2
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3108,6 +3134,19 @@ DESCRIPTION:Professor: Devarajan Rangarajan
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b2213009584a2014fb6254d@bocconi-planner
+DTSTAMP:20261216T042722Z
+LAST-MODIFIED:20261216T042722Z
+DTSTART:20270202T113000Z
+DTEND:20270202T123000Z
+SUMMARY:Extracurricular Activity: L&D Session - BTC Club - Primary and Seco
+ ndary members of BTC - Classroom 2
+LOCATION:Classroom 9 - SDA Asia center
+DESCRIPTION:Note: L&D Session - BTC Club - Primary and Secondary members of
+  BTC - Classroom 2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6af69840ff38f7012d8677b9@bocconi-planner
 DTSTAMP:20261113T045544Z
 LAST-MODIFIED:20261113T045544Z
@@ -3151,6 +3190,19 @@ SUMMARY:Extracurricular Activity: L&D Session - Consuting Club - Mandatory
 LOCATION:Classroom 8 - SDA Asia center
 DESCRIPTION:Note: L&D Session - Consuting Club - Mandatory for Primary memb
  ers\, optional for others - Classroom 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22135120f71d00c30fecfd@bocconi-planner
+DTSTAMP:20261216T042837Z
+LAST-MODIFIED:20261216T042837Z
+DTSTART:20270204T113000Z
+DTEND:20270204T123000Z
+SUMMARY:Extracurricular Activity: Guest Lecture - BTC Club - Primary and Se
+ condary members of BTC - Classroom 10
+LOCATION:Classroom 9 - SDA Asia center
+DESCRIPTION:Note: Guest Lecture - BTC Club - Primary and Secondary members 
+ of BTC - Classroom 10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3274,6 +3326,19 @@ DTEND:20270210T110000Z
 SUMMARY:Corporate Strategy
 LOCATION:Classroom 3 - SDA Asia center
 DESCRIPTION:Professor: Andrea Calabro'
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b22138e6810c30014ead53b@bocconi-planner
+DTSTAMP:20261216T042914Z
+LAST-MODIFIED:20261216T042914Z
+DTSTART:20270210T113000Z
+DTEND:20270210T123000Z
+SUMMARY:Extracurricular Activity: L&D Session - BTC Club - Primary and Seco
+ ndary members of BTC - Classroom 2
+LOCATION:Classroom 9 - SDA Asia center
+DESCRIPTION:Note: L&D Session - BTC Club - Primary and Secondary members of
+  BTC - Classroom 2
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
